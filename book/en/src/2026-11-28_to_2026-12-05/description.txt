@@ -1,0 +1,10 @@
+You can lure animals such as ducks and deer with food
+Added Collective Center, a Marloss Evangelists base
+Added lake buoys and a research station with underwater lab
+Added more small room types to the central lab
+Time skip for NPC help, safe cracking up to 34x faster
+Wind turbine power output changes with wind speed
+Buffed the incandescent husk (bash 1d2 -> 4d3)
+Monsters follow distant sounds all the way
+Auto-travel route shows on Location panel map and minimap
+Aftershock: you can disassemble 26 types of broken robots
