@@ -1,0 +1,10 @@
+Add houseboats and a Bandit island to lakes
+New Zone manager selects many categories at once
+Sort out my loot moves items to other floors
+Deleting a dimension cuts save size by about 90%
+Add Lupine mutations Man's Best Friend and Pack Hunter
+Filthy Clothing mod included by default in experimental
+Quarterstaff uses different attacks by distance
+Flying vehicle autodrive works over open air again
+Fix more than 100 stomachs from one human corpse
+Fix Tab targeting and Precise Shot target issues
